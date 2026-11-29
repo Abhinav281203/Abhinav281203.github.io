@@ -64,7 +64,10 @@
   <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", function (event) {
-      type();
+      // Only the home page has the typing headline.
+      if (document.getElementById("typed")) {
+        type();
+      }
       movingBackgroundImage();
 
       var currentPage = window.location.pathname;
