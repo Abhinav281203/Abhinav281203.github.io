@@ -11,3 +11,9 @@ gem 'wdm', '>= 0.1.0'
 
 # update ruby version
 gem 'webrick'
+
+# Ruby 3.4+/4.0 no longer bundle these as default gems
+gem 'logger'
+gem 'base64'
+gem 'bigdecimal'
+gem 'csv'
